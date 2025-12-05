@@ -1,0 +1,10 @@
+<h1>Add Expense</h1>
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="amount" placeholder="Amount" required>
+    <input type="text" name="category" placeholder="Category" required>
+    <textarea name="description" placeholder="Description"></textarea>
+    <button type="submit">Add Expense</button>
+    
+</form>
+<a href="{% url 'home' %}">Back to Home</a>

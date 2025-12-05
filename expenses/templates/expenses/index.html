@@ -1,0 +1,11 @@
+<h1>Expense Tracker</h1>
+
+<a href="{% url 'add' %}">Add Expense</a>
+<ul>
+{% for expense in expenses %}
+    <li>{{ expense.date }} - {{ expense.category }} - ₹{{ expense.amount }} - {{ expense.description }}</li>
+{% empty %}
+    <li>No expenses added yet.</li>
+{% endfor %}
+</ul>
+<h2>Total Expenses: ₹{{ total_amount }}</h2>
